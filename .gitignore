@@ -23,3 +23,5 @@ src/main/resources/application.properties
 /dist/
 /nbdist/
 /.nb-gradle/
+config.bat
+node_modules
